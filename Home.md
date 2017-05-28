@@ -23,3 +23,9 @@
   * Spring Batch Architecture
 * What's New in Spring Batch 2.2
 * The Domain Language of Batch
+
+## Spring Security
+
+* Getting Started
+* Introduction
+* What’s New
